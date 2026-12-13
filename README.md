@@ -1,13 +1,19 @@
-# Привет, я stalker57241
+# Stalker57241
 
-Программист. Обладаю опытом на Python, C/C++, Rust, Java, JavaScript.
-Работаю с Linux, Git, Docker, SQL.
+Programmer. Using Python, C/C++, Rust, Java, JavaScript.
+Working on Linux, with Git, Docker, SQL.
 
-## Проекты
-- nn — полносвязная нейросеть на Rust с backprop с нуля. MNIST, достигающая 98.14% accuracy.
-- searcher_py — Python, Docker, CI.
-- compressed-data-structure — формат локального хранения данных на C.
-- raylib-cpp — PR в open-source библиотеку (CMake, сборка).
+## Projects
 
-## Стек
+- `nn` — Neural network on Rust using backprop from zero.
+- `searcher_py` — Python, Docker, CI.
+- `compressed-data-structure` — My own format for data.
+- [`crawl_engine`](https://stalker57241.github.io/crawl_engine/) - open-source lightweight engine, written in C+CMake+NCurses.
+  - Waiting for AUR to publish.
+
+## Tech stack
 Python, C++, Rust, SQL, Linux, Docker, Git.
+
+## Route by github-pages
+
+[`Router`](https://stalker57241.github.io/stalker57241/)
